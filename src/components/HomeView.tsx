@@ -88,7 +88,7 @@ export default function HomeView({
                 50% OFF BESTSELLER
               </div>
               <img
-                src="/assets/.aistudio/formom1.webp"
+                src="/formom1.webp"
                 alt="Featured Mother's Day Love Knot Necklace Card"
                 referrerPolicy="no-referrer"
                 onError={(e) => {
@@ -304,7 +304,7 @@ export default function HomeView({
           <div className="relative" id="process-visuals">
             <div className="grid grid-cols-2 gap-4">
               <img
-                src="/assets/.aistudio/formom1.webp"
+                src="/formom1.webp"
                 alt="Luxury Wood Box"
                 referrerPolicy="no-referrer"
                 onError={(e) => {
@@ -313,7 +313,7 @@ export default function HomeView({
                 className="rounded-xl shadow-md border border-gray-150"
               />
               <img
-                src="/assets/.aistudio/tomysoulmate.jpg"
+                src="/tomysoulmate.jpg"
                 alt="Luxury White Gold"
                 referrerPolicy="no-referrer"
                 onError={(e) => {

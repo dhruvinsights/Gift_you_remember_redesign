@@ -72,14 +72,14 @@ export default function Header({
           {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
 
-        {/* LOGO on Left - Using /assets/.aistudio/logo.webp as requested */}
+        {/* LOGO on Left - Using /logo.webp as requested */}
         <div 
           onClick={() => { setActivePage('HOME'); setRecipientFilter(''); setSearchQuery(''); }}
           className="flex items-center cursor-pointer select-none"
           id="logo-container"
         >
           <img
-            src="/assets/.aistudio/logo.webp"
+            src="/logo.webp"
             alt="Logo"
             referrerPolicy="no-referrer"
             className="h-10 md:h-12 w-auto object-contain"
@@ -203,7 +203,7 @@ export default function Header({
             <div>
               <div className="flex items-center justify-between pb-6 border-b border-gray-100">
                 <img
-                  src="/assets/.aistudio/logo.webp"
+                  src="/logo.webp"
                   alt="Logo"
                   referrerPolicy="no-referrer"
                   className="h-8 w-auto object-contain"

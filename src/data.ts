@@ -9,7 +9,7 @@ export const products: Product[] = [
     description: "Show your mom how much she means to you with this gorgeous Love Knot Necklace. The Love Knot represents an unbreakable bond between two souls, symbolizing eternal connection. This gorgeous piece is crafted with a high-shine finish and adorned with crystal embellishments that sparkle elegantly in the light. It is a forever favorite and trending everywhere.",
     price: 59.95,
     originalPrice: 119.90,
-    images: ['/formom1.webp', '/formom2.jpg'],
+    images: ['./formom1.webp', './formom2.jpg'],
     category: "Gifts for Mom",
     recipients: ["Mom"],
     rating: 5.0,
